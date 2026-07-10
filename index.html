@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Admin - Akieni</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2>Akieni Admin</h2>
+            <button class="toggle-btn" id="toggle-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <nav class="menu">
+            <a href="#" class="menu-item active"><i class="fas fa-home"></i> Tableau de bord</a>
+            <a href="#" class="menu-item"><i class="fas fa-users"></i> Utilisateurs</a>
+            <a href="#" class="menu-item"><i class="fas fa-shopping-cart"></i> Commandes</a>
+            <a href="#" class="menu-item"><i class="fas fa-chart-bar"></i> Statistiques</a>
+            <a href="#" class="menu-item"><i class="fas fa-cog"></i> Paramètres</a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Header -->
+        <header class="topbar">
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Rechercher...">
+            </div>
+            
+            <div class="topbar-right">
+                <button class="dark-toggle" id="dark-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="user-profile">
+                    <img src="https://picsum.photos/id/64/40/40" alt="Profile">
+                    <div>
+                        <span class="user-name">Jean Dupont</span>
+                        <span class="user-role">Administrateur</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Content -->
+        <main class="dashboard-content">
+            <h1>Tableau de bord</h1>
+            
+            <!-- Stats Cards -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <i class="fas fa-dollar-sign"></i>
+                    <div>
+                        <h3>45,230 €</h3>
+                        <p>Revenu total</p>
+                    </div>
+                    <span class="growth positive">+12%</span>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-users"></i>
+                    <div>
+                        <h3>1,234</h3>
+                        <p>Utilisateurs</p>
+                    </div>
+                    <span class="growth positive">+8%</span>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-shopping-cart"></i>
+                    <div>
+                        <h3>456</h3>
+                        <p>Commandes</p>
+                    </div>
+                    <span class="growth negative">-3%</span>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-chart-line"></i>
+                    <div>
+                        <h3>+23%</h3>
+                        <p>Croissance</p>
+                    </div>
+                    <span class="growth positive">+23%</span>
+                </div>
+            </div>
+
+            <!-- Table -->
+            <div class="table-container">
+                <h2>Dernières commandes</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Client</th>
+                            <th>Produit</th>
+                            <th>Montant</th>
+                            <th>Statut</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#ORD-001</td>
+                            <td>Marie Kimbala</td>
+                            <td>Formation React</td>
+                            <td>299 €</td>
+                            <td><span class="status completed">Terminé</span></td>
+                        </tr>
+                        <tr>
+                            <td>#ORD-002</td>
+                            <td>Paul Ngoma</td>
+                            <td>Template Dashboard</td>
+                            <td>149 €</td>
+                            <td><span class="status pending">En cours</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Akieni - Dashboard Admin</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
